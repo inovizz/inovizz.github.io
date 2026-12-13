@@ -1,8 +1,15 @@
 <footer class="footer">
-    <p>&copy; {{site.username}}</p>
-    <p>Build with Jekyll and <span class="love">❤</span> by Sanchit | Originally developed by <a href="https://github.com/nrandecker">Nathan Randecker</a></p>
+  <div class="footer-cta">
+    <h2>Building something with enterprise AI?</h2>
+    <p>I'm happy to talk architecture, knowledge platforms, or growing AI engineering teams.</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="mailto:hey@inovizz.com">Email me</a>
+      <a class="btn" href="https://linkedin.com/in/inovizz" target="_blank" rel="noopener">Connect on LinkedIn</a>
+    </div>
+  </div>
+  <div class="footer-base">
+    <span>© {{ site.time | date: '%Y' }} Sanchit Balchandani · Hyderabad, India</span>
+    <span>Built with Jekyll. Hosted on GitHub Pages.</span>
+  </div>
 </footer>
-<script src="//cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
-<script src="{{ "/assets/js/sweet-scroll.min.js" | prepend: site.baseurl }}"></script>
-<script src="{{ "/assets/js/main.js" | prepend: site.baseurl }}"></script>
-{% include google-analytics.html %}
+<script src="/assets/js/site.js" defer></script>
